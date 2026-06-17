@@ -1,0 +1,5 @@
+opencv-python>=4.8.0       # Video capture, image processing (edge detection, contours, annotations)
+ultralytics>=8.1.0         # YOLOv8 object detection model & YOLO-World
+numpy>=1.24.0              # Array operations for image manipulation & fill-level math
+Pillow>=10.0.0             # Image format handling (used by ultralytics & streamlit)
+streamlit>=1.30.0          # Web dashboard for live monitoring UI
